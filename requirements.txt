@@ -1,0 +1,9 @@
+# Pinned versions used for the paper. Python 3.10-3.12 recommended (Google Colab works).
+# torch is pre-installed on Colab; elsewhere install it first (https://pytorch.org).
+tabpfn==2.0.9          # TabPFN v2 (Hollmann et al., Nature 2025); weights download from Hugging Face, no login needed
+scikit-learn==1.6.1
+ucimlrepo==0.0.7
+numpy>=1.26,<3
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
